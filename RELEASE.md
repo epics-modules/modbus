@@ -1,6 +1,6 @@
 # modbus: Modbus Support - Release Notes
 
-## R3-5 (September XXX, 2026)
+## R3-5 (November 5, 2026)
 - Added support for resetting the I/O statistics for a driver.
   Added ResetStatistics record to modbusStatistics.template, 
   and added this PV to the modbusStatistics OPI screens.
